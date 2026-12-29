@@ -1,3 +1,28 @@
+## Features
+
+```mermaid
+
+- **Dataset Exploration:** Analyzes healthcare data to understand patient information, missing values, and stroke distribution.
+- **Data Preprocessing:** Handles missing BMI values using median imputation and removes unnecessary ID and "Other" gender records.
+- **Exploratory Data Analysis (EDA):** Visualizes stroke distribution, age distribution, and average glucose levels.
+- **Feature and Target Separation:** Separates input features from the target variable (`stroke`).
+- **Train-Test Split:** Splits the dataset into 80% training data and 20% testing data using stratified sampling.
+- **Feature Scaling and Encoding:** Applies StandardScaler to numerical features and OneHotEncoder to categorical features.
+- **Class Imbalance Handling:** Uses SMOTE to address the imbalance between stroke and non-stroke cases during model training.
+- **Multiple Machine Learning Algorithms:** Implements and compares four classification algorithms:
+  - Logistic Regression
+  - Gaussian Naive Bayes
+  - K-Nearest Neighbors (KNN)
+  - Decision Tree
+- **Model Evaluation:** Uses 5-fold Stratified Cross-Validation to compare model performance.
+- **Performance Metrics:** Evaluates models using Accuracy, Precision, Recall, F1-Score, F2-Score, and ROC-AUC.
+- **Best Model Selection:** Selects the best-performing model based on the F2-Score.
+- **Final Model Testing:** Evaluates the selected model on unseen test data.
+- **Confusion Matrix:** Displays classification results for stroke and non-stroke predictions.
+- **Classification Report:** Provides a detailed performance summary of the selected model.
+
+
+
 ## Project Workflow
 
 ```mermaid
