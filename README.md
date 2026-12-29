@@ -1,7 +1,5 @@
 ## Features
 
-```mermaid
-
 - **Dataset Exploration:** Analyzes healthcare data to understand patient information, missing values, and stroke distribution.
 - **Data Preprocessing:** Handles missing BMI values using median imputation and removes unnecessary ID and "Other" gender records.
 - **Exploratory Data Analysis (EDA):** Visualizes stroke distribution, age distribution, and average glucose levels.
