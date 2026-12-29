@@ -132,3 +132,8 @@ flowchart TD
 
 ### Classification Report
 ![Classification Report](Classification%20Report.png)
+
+
+
+## Conclusion
+This project uses machine learning to predict stroke using healthcare data. It includes data cleaning, preprocessing, handling imbalanced data with SMOTE, and comparing four machine learning models. The best model is selected based on its F2-Score and tested using different performance metrics. Through this project, we learned how machine learning can be used to analyze healthcare data and make predictions.
