@@ -104,15 +104,6 @@ flowchart TD
 
 
 
-## How to Run the Project
-
-1. Clone or download this repository.
-2. Open the notebook `FINAL Brain Stroke Prediction.ipynb` in Google Colab or Jupyter Notebook.
-3. Make sure the dataset file `healthcare-dataset-stroke-data.csv` is available.
-4. Update the dataset file path if necessary.
-5. Run all notebook cells from top to bottom.
-6. Review the model comparison results, performance graph, confusion matrix, and classification report.
-
 ## Limitations
 
 - The dataset contains structured healthcare records, not MRI or CT brain images.
@@ -121,6 +112,27 @@ flowchart TD
 - The predictions are experimental and are not clinically validated.
 - This project is developed for educational purposes and must not be used as a substitute for professional medical assessment or diagnosis.
 
-## Conclusion
 
+## Project Screenshots
+
+### Dataset Preview
+![Dataset Preview](screenshots/Dataset-preview.png)
+
+### Exploratory Data Analysis
+![EDA Visualization](screenshots/Data-Analysis.png)
+
+### Model Comparison
+![Model Comparison](screenshots/Model-Comparison.png)
+
+### Performance Comparison Graph
+![Performance Graph](screenshots/Performance-Graph.png)
+
+### Confusion Matrix
+![Confusion Matrix](screenshots/Confusion-Matrix.png)
+
+### Classification Report
+![Classification Report](screenshots/Classification-Report.png)
+
+
+## Conclusion
 This project demonstrates a complete machine learning workflow for brain stroke prediction using structured healthcare data. It explores and preprocesses the dataset, handles class imbalance using SMOTE, compares four machine learning algorithms, and evaluates the selected model using multiple performance metrics.
