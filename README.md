@@ -116,23 +116,19 @@ flowchart TD
 ## Project Screenshots
 
 ### Dataset Preview
-![Dataset Preview](screenshots/Dataset-preview.png)
+![Dataset Preview](Dataset%20preview.png)
 
 ### Exploratory Data Analysis
-![EDA Visualization](screenshots/Data-Analysis.png)
+![EDA Visualization](Data%20Anaysis.png)
 
 ### Model Comparison
-![Model Comparison](screenshots/Model-Comparison.png)
+![Model Comparison](Model%20Comparison.png)
 
 ### Performance Comparison Graph
-![Performance Graph](screenshots/Performance-Graph.png)
+![Performance Graph](Performance%20Graph.png)
 
 ### Confusion Matrix
-![Confusion Matrix](screenshots/Confusion-Matrix.png)
+![Confusion Matrix](Confusion%20Matrix.png)
 
 ### Classification Report
-![Classification Report](screenshots/Classification-Report.png)
-
-
-## Conclusion
-This project demonstrates a complete machine learning workflow for brain stroke prediction using structured healthcare data. It explores and preprocesses the dataset, handles class imbalance using SMOTE, compares four machine learning algorithms, and evaluates the selected model using multiple performance metrics.
+![Classification Report](Classification%20Report.png)
